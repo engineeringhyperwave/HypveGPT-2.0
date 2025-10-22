@@ -2,7 +2,7 @@ let chatVisible = false;
 let cancelReply = false;
 
 // ✅ 替换成你的 ngrok 地址或者本地地址
-const API_URL = "https://ungesticular-pretendedly-noelia.ngrok-free.dev/generate";
+const API_URL = "/generate";
 
 // ✅ 清理非法 emoji 或乱码字符，避免“��”显示
 function sanitizeText(text) {
