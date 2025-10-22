@@ -54,7 +54,4 @@ def generate():
         print("调用失败:", e)
         return jsonify({"response": "❌ 模型服务暂时不可用，请稍后再试。"})
 
-# 启动 Flask 应用（兼容本地和 Render）
-if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=True)
+
